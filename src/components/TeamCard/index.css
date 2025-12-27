@@ -1,0 +1,19 @@
+.team-card{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:#ffffff33;
+  padding:12px;
+  border-radius:8px;
+}
+.team-card-image{
+  width:100px;
+  height:100px;
+  object-fit:contain;
+}
+.team-card-name{
+  color:#ffffff;
+  text-align:center;
+  margin-top:8px;
+  font-family:'Bree Serif',serif;
+}

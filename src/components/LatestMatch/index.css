@@ -1,0 +1,38 @@
+.latest-match-container {
+  background: #ffffff33;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.latest-title {
+  color: #fff;
+  font-family: 'Bree Serif', serif;
+  margin-bottom: 12px;
+}
+
+.latest-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.latest-left,
+.latest-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.latest-logo {
+  width: 120px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.latest-left p,
+.latest-right p {
+  margin: 6px 0;
+  color: #fff;
+}

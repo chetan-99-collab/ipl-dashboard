@@ -1,0 +1,64 @@
+.team-matches-bg {
+  min-height: 100vh;
+  padding: 16px;
+}
+.back-btn {
+  background: #ffffff33;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 12px;
+}
+.team-banner {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+}
+.recent-matches-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.recent-match-item {
+  width: 260px;
+}
+
+/* gradients for teams */
+.gradient-rcb {
+  background: linear-gradient(90deg, #d91c1f, #0f172a);
+}
+.gradient-kkr {
+  background: linear-gradient(90deg, #4f5db0, #5755a7);
+}
+.gradient-mi {
+  background: linear-gradient(90deg, #13418b, #0f172a);
+}
+.gradient-srh {
+  background: linear-gradient(90deg, #f26d22, #d91c1f);
+}
+.gradient-csk {
+  background: linear-gradient(90deg, #f7db00, #a4261d);
+}
+.gradient-rr {
+  background: linear-gradient(90deg, #da237b, #f26d22);
+}
+.gradient-pbks {
+  background: linear-gradient(90deg, #ffffff33, #13418b);
+}
+.gradient-dc {
+  background: linear-gradient(90deg, #5755a7, #4f5db0);
+}
+.gradient-default {
+  background: #1e293b;
+}

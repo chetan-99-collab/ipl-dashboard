@@ -1,0 +1,12 @@
+.notfound-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.notfound-text {
+  font-family: 'Bree Serif', serif;
+  color: #ffffff;
+  font-size: 28px;
+}

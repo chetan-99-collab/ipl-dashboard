@@ -1,0 +1,26 @@
+.match-card {
+  background: #ffffff33;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.match-logo {
+  width: 120px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.match-team,
+.match-result,
+.match-status {
+  color: #fff;
+  margin: 6px 0;
+}
+
+.match-status.won {
+  color: #18ed66;
+}
